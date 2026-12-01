@@ -1,7 +1,7 @@
 """Draw every crop frame from tools/photos.py on its source photo, to check framing before cutting.
 
 Usage (from the repo root):  python -I tools/crops_preview.py <out_dir> [slug ...]
-Writes <out_dir>/crops-<slug>.jpg: one tile per role, green = kept area, red = blurred plates.
+Writes <out_dir>/crops-<slug>.jpg: one tile per role, green = kept area, red = blurred plate outlines.
 """
 import os
 import sys
@@ -45,8 +45,8 @@ def main():
 			t.paste(dim, (0, 0), mask)
 			d = ImageDraw.Draw(t)
 			d.rectangle((x0 * k, y0 * k, x1 * k, y1 * k), outline="lime", width=3)
-			for b in plates:
-				d.rectangle((b[0] * t.width, b[1] * TH, b[2] * t.width, b[3] * TH), outline="red", width=3)
+			for q in plates:
+				d.polygon([(x * t.width, y * TH) for x, y in q], outline="red", width=3)
 			d.text((6, 4), f"{role} {f} cy={cy}", fill="yellow", font=font, stroke_width=2, stroke_fill="black")
 			tiles.append(t)
 		sheet = Image.new("RGB", (sum(t.width for t in tiles) + 8 * len(tiles), TH), "white")
