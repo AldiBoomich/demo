@@ -480,6 +480,127 @@ REAL_PRICES = "Цены на странице — пример по рынку �
 REAL_WORKS = "Фото из вашей карточки в 2GIS. На готовом сайте поставим лучшие работы из Instagram."
 
 
+# ---------- Uralsk (collected from public 2GIS cards 2026-12-02; no price lists in the cards) ----------
+NO_PRICES = "Цену назовём по фото машины. В карточке 2GIS цен нет — на готовом сайте здесь будут ваши цены «от», менять их можно самим."
+URALSK = {"city": "Уральск", "city_slug": "uralsk", "prices_intro": NO_PRICES}
+
+STUDIOS.update({
+	"grauto": {**URALSK, "accent": ("#C8102E", "#A50D26", "#FFFFFF", "#C8102E"),
+		"name": "GR Auto", "logo": '<span>GR AUTO<span class="logo-sub">detailing</span></span>',
+		"phone": "+77018505858", "address": "Уральск, улица Шолохова, 26", "hours": "Ежедневно, 9:00–20:00", "hours_schema": "Mo-Su 09:00-20:00",
+		"firm": "70000001043419897", "rating": "5,0", "reviews_n": 113,
+		"h1": "Тонировка, бронеплёнка и химчистка в Уральске",
+		"lead": "Студия детейлинга на улице Шолохова: тонировка, в том числе хамелеон, бронеплёнка на зоны риска и на весь кузов, химчистка салона и шумоизоляция. Пришлите марку машины в WhatsApp, скажем цену и срок.",
+		"facts": [("Премия 2GIS", "Лучший детейлинг 2026"), ("Рейтинг в 2GIS", "5,0, 113 отзывов"), ("Работаем", "ежедневно, 9:00–20:00")],
+		"ledger": [(TINT[0], TINT[1], TINT[2], "после осмотра"),
+				   ("Тонировка «хамелеон»", "Плёнка, которая меняет оттенок в зависимости от угла и света.", "1 день", "после осмотра"),
+				   PPF_ZONES,
+				   (PPF_FULL[0], PPF_FULL[1], PPF_FULL[2], "после осмотра"),
+				   (CLEAN[0], CLEAN[1], CLEAN[2], "после осмотра"),
+				   (NOISE[0], NOISE[1], NOISE[2], "после осмотра")],
+		"hero_alt": "Белый Kia Sorento в боксе GR Auto под светом-сотами",
+		"works": [("w1", "Hyundai Tucson: оклейка плёнкой."), ("w2", "Белый кроссовер под логотипом студии."),
+				  ("w3", "Kia K5 в боксе."), ("w4", "Hyundai Tucson в боксе.")],
+		"bay": ("bay", "Бокс GR Auto: свет-соты над машиной."),
+		"quotes": ["Отличный мастер! Сделал тонировку качественно, аккуратно и профессионально. Результатом остался очень доволен, всё выполнено на высшем уровне.",
+				   "Заезжал на люкс пакет! Всё идеально заклеили как положено! Советую, лучший в своём деле!",
+				   "Клеил хамелеон тонировку на свою машину, приняли быстро и сделали чётко, результатом доволен."],
+		"faq": [FAQ_TINT, FAQ_FILM, FAQ_SALT],
+		"tagline": "студия детейлинга в Уральске",
+	},
+	"topclean": {**URALSK, "accent": ("#1E56B8", "#17449A", "#FFFFFF", "#1E56B8"),
+		"name": "Top Clean", "logo": '<span>TOP CLEAN<span class="logo-sub">автокомплекс</span></span>',
+		"phone": "+77018493838", "address": "Уральск, улица Гагарина, 97/3", "hours": "Ежедневно, 9:00–21:00", "hours_schema": "Mo-Su 09:00-21:00",
+		"firm": "70000001024915915", "rating": "4,8", "reviews_n": 132,
+		"h1": "Мойка, химчистка и полировка в Уральске",
+		"lead": "Автокомплекс на улице Гагарина: мойка, химчистка салона, полировка и шиномонтаж в одном месте. Напишите в WhatsApp, что нужно сделать, скажем цену и время.",
+		"facts": [("Премия 2GIS", "Лучший детейлинг 2026"), ("Рейтинг в 2GIS", "4,8, 132 отзыва"), ("Работаем", "ежедневно, 9:00–21:00")],
+		"ledger": [("Мойка кузова", "Кузов, диски и проёмы, сушка без разводов.", "от 30 минут", "по запросу"),
+				   ("Мойка двигателя и днища", "Убираем грязь и реагенты снизу и под капотом.", "1 час", "по запросу"),
+				   (CLEAN[0], CLEAN[1], CLEAN[2], "после осмотра"),
+				   (POLISH[0], POLISH[1], POLISH[2], "после осмотра"),
+				   ("Шиномонтаж", "Сезонная замена шин, ремонт порезов, правка дисков.", "от 30 минут", "по запросу")],
+		"hero_alt": "Чёрный Infiniti у автокомплекса Top Clean",
+		"works": [("w1", "Infiniti после мойки."), ("w2", "Заднее сиденье после химчистки."),
+				  ("w3", "Внедорожник после мойки."), ("w4", "Мойка: активная пена на кузове.")],
+		"bay": ("bay", "Автокомплекс на Гагарина, 97/3."),
+		"quotes": ["Отличная автомойка! Машину помыли качественно и аккуратно, всё сделали быстро. Персонал вежливый. После мойки автомобиль выглядит как новый — ни разводов, ни грязи не осталось.",
+				   "Поставил машину на химчистку салона, мастеру Александру. В итоге сделали полную химчистку всей машины, отполировали салон и всю помыли! Очень понравилось качество работы."],
+		"faq": [FAQ_SALT, FAQ_POLISH,
+				("Можно ли записаться заранее?", "Да, напишите в WhatsApp удобное время, подтвердим запись.")],
+		"tagline": "автокомплекс в Уральске",
+	},
+	"1337": {**URALSK, "accent": ("#2F4FA0", "#263F82", "#FFFFFF", "#2F4FA0"),
+		"name": "1337 Detailing", "logo": '<span>1337<span class="logo-sub">detailing studio</span></span>',
+		"phone": "+77066001337", "address": "Уральск, улица Академика Асана Тайманова, 221в", "hours": "Пн–Пт, 9:00–19:00", "hours_schema": "Mo-Fr 09:00-19:00",
+		"firm": "70000001059655777", "rating": "5,0", "reviews_n": 74,
+		"h1": "Шумоизоляция, бронеплёнка и полировка в Уральске",
+		"lead": "Студия на улице Тайманова: шумоизоляция пола, дверей и арок, бронеплёнка, полировка кузова и чистка подкапотного пространства. Пришлите марку машины в WhatsApp, скажем цену и срок.",
+		"facts": [("Премия 2GIS", "Лучший детейлинг 2023"), ("Рейтинг в 2GIS", "5,0, 74 отзыва"), ("Работаем", "пн–пт, 9:00–19:00")],
+		"ledger": [(NOISE[0], NOISE[1], NOISE[2], "после осмотра"),
+				   PPF_ZONES,
+				   (PPF_FULL[0], PPF_FULL[1], PPF_FULL[2], "после осмотра"),
+				   (POLISH[0], POLISH[1], POLISH[2], "после осмотра"),
+				   ("Чистка подкапотного пространства", "Двигатель и отсек без грязи и масляных пятен.", "2–3 часа", "по запросу"),
+				   ("Доводчики дверей", "Двери закрываются сами, без хлопка.", "1 день", "после осмотра")],
+		"hero_alt": "Чёрный Volkswagen Tiguan в боксе студии 1337",
+		"works": [("w1", "Подкапотное пространство после чистки."), ("w2", "Шумоизоляция пола и багажника."),
+				  ("w3", "Салон Volkswagen после чистки."), ("w4", "Шумоизоляция пола.")],
+		"bay": ("bay", "Студия 1337 на Тайманова, 221в."),
+		"quotes": ["Лучший детейлинг-центр. Сделала плёнку год назад, в течение года по моим запросам всегда были на связи, всегда исправляли нюансы. Профессионалы своего дела.",
+				   "Это действительно лучший детейлинг в Уральске. Обращалась два раза. Грамотная работа и с гарантией.",
+				   "Делают не только полировку и оклейку бронеплёнкой, но так же можно поставить доводчики дверей. Всё сделали аккуратно, как и договаривались, за один день."],
+		"faq": [("Сколько времени занимает шумоизоляция?", "Зависит от машины и зон: пол, двери, арки, крыша. Точный срок скажем после осмотра."),
+				FAQ_FILM, FAQ_POLISH],
+		"tagline": "детейлинг-студия в Уральске",
+	},
+	"md": {**URALSK, "accent": ("#E2B437", "#C99A22", "#15171A", "#8A6510"),
+		"name": "M&D Detailing", "logo": '<span>MD<span class="logo-sub">detailing</span></span>',
+		"phone": "+77074122003", "address": "Уральск, Придорожная улица, 33/1", "hours": "Ежедневно, круглосуточно", "hours_schema": "Mo-Su 00:00-24:00",
+		"firm": "70000001099690601", "rating": "5,0", "reviews_n": 84,
+		"h1": "Бронеплёнка, полировка и шумоизоляция в Уральске",
+		"lead": "Студия детейлинга на Придорожной улице: бронеплёнка, полировка кузова, шумоизоляция и утепление салона. Пришлите марку машины в WhatsApp, скажем цену и срок.",
+		"facts": [("Премия 2GIS", "Лучший детейлинг 2023"), ("Рейтинг в 2GIS", "5,0, 84 отзыва"), ("Работаем", "ежедневно, круглосуточно")],
+		"ledger": [(PPF_FULL[0], PPF_FULL[1], PPF_FULL[2], "после осмотра"),
+				   PPF_ZONES,
+				   (POLISH[0], POLISH[1], POLISH[2], "после осмотра"),
+				   (NOISE[0], NOISE[1], NOISE[2], "после осмотра"),
+				   ("Утепление салона", "Дополнительный слой под обшивкой: в мороз салон прогревается быстрее и дольше держит тепло.", "1–2 дня", "после осмотра")],
+		"hero_alt": "Белый Hyundai Tucson в студии M&D Detailing",
+		"works": [("w1", "Lexus RX в студии."), ("w2", "Полировка кузова."),
+				  ("w3", "Porsche 911 в боксе."), ("w4", "Porsche 911, вид сбоку.")],
+		"bay": ("bay", "Бокс студии на несколько машин."),
+		"quotes": ["Бронеплёнка кузова на высшем уровне, очень понравилось, всем рекомендую, спасибо Дильмат.",
+				   "Очень понравился детейлинг! Машину привели в идеальное состояние — кузов блестит. Всё сделали аккуратно, качественно и с вниманием к деталям.",
+				   "Хороший детейлинг, приятное обслуживание и аккуратный подход к работе. Видно, что уделяют внимание деталям."],
+		"faq": [FAQ_FILM, FAQ_POLISH, FAQ_SALT],
+		"tagline": "студия детейлинга в Уральске",
+	},
+	"dv": {**URALSK, "city": "с. Асан", "accent": ("#B5471B", "#963A16", "#FFFFFF", "#B5471B"),
+		"name": "DV Detailing", "logo": '<span>DV<span class="logo-sub">detailing center</span></span>',
+		"phone": "+77774782434", "address": "с. Асан, улица Солнечная, 1/4", "hours": "Пн–Пт, 9:00–19:00", "hours_schema": "Mo-Fr 09:00-19:00",
+		"firm": "70000001078596402", "rating": "4,8", "reviews_n": 30,
+		"h1": "Бронеплёнка и матовая оклейка рядом с Уральском",
+		"lead": "Детейлинг-центр в селе Асан: прозрачная бронеплёнка и матовая плёнка на весь кузов, антихром, шумоизоляция арок и химчистка. Пришлите марку машины в WhatsApp, покажем образцы плёнок и скажем цену.",
+		"facts": [("Рейтинг в 2GIS", "4,8, 30 отзывов"), ("Плёнки", "покажем образцы до работы"), ("Работаем", "пн–пт, 9:00–19:00")],
+		"ledger": [(PPF_FULL[0], PPF_FULL[1], PPF_FULL[2], "после осмотра"),
+				   ("Матовая и цветная плёнка", COLOR_FILM[1], COLOR_FILM[2], "после осмотра"),
+				   ("Антихром", "Чёрная плёнка на хромированные детали.", "1 день", "после осмотра"),
+				   ("Шумоизоляция арок", "Меньше шума от шин и камней из-под колёс.", "1 день", "после осмотра"),
+				   ("Защитная сетка радиатора", "Сетка за решёткой бампера ловит камни до радиатора.", "2–3 часа", "после осмотра"),
+				   (CLEAN[0], CLEAN[1], CLEAN[2], "после осмотра")],
+		"hero_alt": "Кроссовер в матовой чёрной плёнке у DV Detailing Center",
+		"works": [("w1", "Два Lexus RX у Detailing DV Center."), ("w2", "Машина в матовой плёнке у студии."),
+				  ("w3", "Porsche 911 и Mercedes W123 в боксе."), ("w4", "Range Rover в боксе.")],
+		"bay": ("bay", "Бокс DV: светлый пол, свет по всему потолку."),
+		"quotes": ["Сделали недавно полную оклейку машины в матовую плёнку, шумоизоляцию арок, установили защиту радиатора, антихром. Соотношение цена-качество очень высокое.",
+				   "Оклейка защитной плёнкой — нужная вещь для новой машины! Сразу поехал после покупки и не зря. За полгода ни одной царапинки.",
+				   "Понравилось, что сразу объяснили, какая плёнка лучше, и показали образцы. Оклеил весь кузов прозрачной бронёй."],
+		"faq": [FAQ_FILM, FAQ_COLOR, FAQ_SALT],
+		"tagline": "детейлинг-центр рядом с Уральском",
+	},
+})
+
 # ---------- rendering ----------
 def picture(slug, s, role, sizes, alt, cls="", eager=False):
 	if s.get("stock"):
@@ -495,7 +616,12 @@ def picture(slug, s, role, sizes, alt, cls="", eager=False):
 			f'width="{wl}" height="{hl}" {load} alt="{E(alt)}">'), (src_l, src_s, wl, ws)
 
 
-def ledger_row(name, desc, time, price):
+def ledger_row(name, desc, time, price, show_price=True):
+	if not show_price:
+		return (f'\t\t\t\t<div class="ledger-row" role="row">\n'
+				f'\t\t\t\t\t<div role="cell" class="ledger-name"><h3>{E(name)}</h3><p>{E(nb(desc))}</p></div>\n'
+				f'\t\t\t\t\t<div role="cell" class="ledger-time">{E(time)}</div>\n'
+				f'\t\t\t\t</div>')
 	if price.startswith("от "):
 		p, cls = f'<span>от</span> {E(price[3:])}', "ledger-price"
 	else:
@@ -530,8 +656,15 @@ def build(slug, s):
 		with open(os.path.join(ROOT, slug, "img", "manifest.json"), encoding="utf-8") as fh:
 			s["manifest"] = json.load(fh)
 	firm = s.get("firm")
-	firm_url = f"https://2gis.kz/almaty/firm/{firm}" if firm else "https://2gis.kz/almaty"
+	city, city_slug = s.get("city", "Алматы"), s.get("city_slug", "almaty")
+	street = s["address"].replace(city + ", ", "")
+	firm_url = f"https://2gis.kz/{city_slug}/firm/{firm}" if firm else f"https://2gis.kz/{city_slug}"
 	services = [row[0] for row in s["ledger"]]
+	has_prices = any(row[3].startswith("от ") for row in s["ledger"])
+	heads = ["Услуга", "Срок"] + (["Цена"] if has_prices else [])
+	acc = s.get("accent")  # (button, button hover, text on button, accent text on light background)
+	accent_style = (f'<style>:root {{ --c-action: {acc[0]}; --c-action-hover: {acc[1]}; --c-on-action: {acc[2]}; --c-action-ink: {acc[3]}; }}</style>'
+					if acc else "")
 
 	hero_img, (hl, hs, hwl, hws) = picture(slug, s, "hero", "(min-width: 900px) 58vw, 100vw", s["hero_alt"], eager=True)
 	preload = (f'<link rel="preload" as="image" href="{hl}" imagesrcset="{hs} {hws}w, {hl} {hwl}w" '
@@ -560,13 +693,13 @@ def build(slug, s):
 	else:
 		process_media, process_class = "", " no-media"
 
-	nav = [("prices", "Цены")] + ([("report", "Замер краски")] if s.get("report") else []) + [("works", "Работы"), ("reviews", "Отзывы"), ("faq", "Вопросы"), ("contacts", "Контакты")]
+	nav = [("prices", "Цены" if has_prices else "Услуги")] + ([("report", "Замер краски")] if s.get("report") else []) + [("works", "Работы"), ("reviews", "Отзывы"), ("faq", "Вопросы"), ("contacts", "Контакты")]
 	schema = {"@context": "https://schema.org", "@type": "AutoRepair", "name": s["name"], "telephone": phone_display(s["phone"]),
-			  "address": {"@type": "PostalAddress", "streetAddress": s["address"].replace("Алматы, ", ""), "addressLocality": "Алматы", "addressCountry": "KZ"},
+			  "address": {"@type": "PostalAddress", "streetAddress": street, "addressLocality": city, "addressCountry": "KZ"},
 			  "openingHours": s["hours_schema"]}
 	values = {
 		"title": f'{s["name"]} — {s["h1"][0].lower() + s["h1"][1:]}',
-		"description": s.get("description") or f'{s["name"]}: {", ".join(x.lower() for x in services[:4])}. Алматы, {s["address"].replace("Алматы, ", "")}.',
+		"description": s.get("description") or f'{s["name"]}: {", ".join(x.lower() for x in services[:4])}. {city}, {street}.',
 		"hero_preload": preload, "hero_img": hero_img,
 		"schema": json.dumps(schema, ensure_ascii=False),
 		"banner": (f'<p class="draft-banner">Черновик сайта для {E(s["name"])}: структура и дизайн. Тексты и цены уточним с вами.</p>' if draft else ""),
@@ -577,7 +710,15 @@ def build(slug, s):
 		"h1": E(nb(s["h1"])), "lead": E(nb(s["lead"])),
 		"facts": "".join(f"<div><dt>{E(a)}</dt><dd>{E(b)}</dd></div>" for a, b in s["facts"]),
 		"prices_intro": E(s.get("prices_intro", REAL_PRICES)),
-		"ledger": "\n".join(ledger_row(*r) for r in s["ledger"]),
+		"ledger": "\n".join(ledger_row(*r, show_price=has_prices) for r in s["ledger"]),
+		"accent_style": accent_style,
+		"prices_title": "Цены без звонка" if has_prices else "Услуги и сроки",
+		"ledger_class": "" if has_prices else " ledger-noprice",
+		"ledger_label": "Цены на услуги" if has_prices else "Услуги и сроки",
+		"ledger_head": "\n".join(f'\t\t\t\t\t<span role="columnheader">{h}</span>' for h in heads),
+		"after_ledger": ("Пришлите в WhatsApp марку и год машины, ответим с ценой в рабочее время." if has_prices
+						 else "Пришлите в WhatsApp марку, год и фото машины: назовём цену и срок в рабочее время."),
+		"price_cta": "Узнать цену для своей машины" if has_prices else "Узнать цену по фото",
 		"report": REPORT if s.get("report") else "",
 		"works_intro": E(s.get("works_intro", REAL_WORKS)), "works": "\n".join(works), "works_count": str(len(works)),
 		"steps": "\n".join(f"\t\t\t\t\t<li><h3>{E(a)}</h3><p>{E(nb(b))}</p></li>" for a, b in s.get("steps", STEPS_REAL)),

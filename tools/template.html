@@ -10,7 +10,7 @@
 <link rel="preload" href="../assets/fonts/geologica-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/onest-text.woff2" as="font" type="font/woff2" crossorigin>
 {{hero_preload}}
-<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/style.css">{{accent_style}}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2315171A'/%3E%3C/svg%3E">
 <script type="application/ld+json">{{schema}}</script>
 </head>
@@ -55,22 +55,20 @@
 	<section class="section section-surface" id="prices" aria-labelledby="prices-title">
 		<div class="wrap">
 			<div class="section-head">
-				<h2 id="prices-title">Цены без звонка</h2>
+				<h2 id="prices-title">{{prices_title}}</h2>
 				<p>{{prices_intro}}</p>
 			</div>
-			<div class="ledger" role="table" aria-label="Цены на услуги">
+			<div class="ledger{{ledger_class}}" role="table" aria-label="{{ledger_label}}">
 				<div class="ledger-head" role="row">
-					<span role="columnheader">Услуга</span>
-					<span role="columnheader">Срок</span>
-					<span role="columnheader">Цена</span>
+{{ledger_head}}
 				</div>
 {{ledger}}
 			</div>
 			<div class="after-ledger">
-				<p>Пришлите в WhatsApp марку и год машины, ответим с ценой в рабочее время.</p>
+				<p>{{after_ledger}}</p>
 				<a class="btn btn-primary" href="https://wa.me/{{wa}}?text={{wa_text}}">
 					<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>
-					Узнать цену для своей машины
+					{{price_cta}}
 				</a>
 			</div>
 		</div>
