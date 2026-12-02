@@ -1,4 +1,4 @@
-// Lead form: client-side check and a demo success state.
+// Lead form: client-side check. Draft only: nothing is sent, the message says so.
 // In the real site the form posts to the server, which sends the lead to Telegram and e-mail.
 (function () {
 	var form = document.getElementById('lead-form');
@@ -27,6 +27,6 @@
 		}
 		form.querySelector('button[type="submit"]').disabled = true;
 		status.classList.add('is-ok');
-		status.textContent = 'Заявка отправлена. Перезвоним в течение 15 минут в рабочее время.';
+		status.textContent = 'Это черновик: заявка никуда не отправлена. На готовом сайте она сразу придёт вам в Telegram.';
 	});
 })();
